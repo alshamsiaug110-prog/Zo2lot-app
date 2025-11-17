@@ -1,0 +1,143 @@
+Serial No.,Plot Number,Building Number,Unit Number,Type,Dev Name,Type 3,Type 4,BUA with Terraces,Land,Garden,Roof Area,No.Bedrooms,Floor,Maid Room,Driver Room,Touristic Status,Status,Final Price,Delivery Date
+1,1,JF11-VSV-001,JF11-VSV-001,VSV,The Una Villa,One-Sided Villa,One-Sided Villa,191,225,0,46,4,Ground + First + Penthouse,Yes,No,Yes,Available,"20,012,000",4 Years
+2,2,JF11-VSV-002,JF11-VSV-002,VSV,The Una Villa,One-Sided Villa,One-Sided Villa,191,225,0,46,4,Ground + First + Penthouse,Yes,No,Yes,Available,"20,143,000",4 Years
+3,3,JF11-VUV-003,JF11-VUV-003-01,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 01,152,189,0,0,3,Ground + First,Yes,No,Yes,Available,"16,399,000",4 Years
+4,3,JF11-VUV-003,JF11-VUV-003-04,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,150,177,0,0,3,Ground + First,Yes,No,Yes,Available,"15,928,000",4 Years
+5,3,JF11-VUV-003,JF11-VUV-003-05,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,150,176,0,0,3,Ground + First,Yes,No,Yes,Available,"15,622,000",4 Years
+6,3,JF11-VUV-003,JF11-VUV-003-06,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 04,149,227,0,0,3,Ground + First,Yes,No,Yes,Available,"16,415,000",4 Years
+7,4,JF11-VAV-004,JF11-VAV-004-01,VAV,The Duo Villa,Twin House,Twin House - Type 01,166,219,0,0,3,Ground + First,Yes,No,Yes,Available,"18,174,000",4 Years
+8,5,JF11-VUV-005,JF11-VUV-005-01,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 01,152,182,0,0,3,Ground + First,Yes,No,Yes,Available,"15,706,000",4 Years
+9,5,JF11-VUV-005,JF11-VUV-005-04,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,150,172,0,0,3,Ground + First,Yes,No,Yes,Available,"15,761,000",4 Years
+10,9,JF11-VUV-009,JF11-VUV-009-01,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 01,152,182,0,0,3,Ground + First,Yes,No,Yes,Available,"16,210,000",4 Years
+11,9,JF11-VUV-009,JF11-VUV-009-06,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 04,149,213,0,0,3,Ground + First,Yes,No,Yes,Available,"16,335,000",4 Years
+12,10,JF11-VAV-010,JF11-VAV-010-01,VAV,The Duo Villa,Twin House,Twin House - Type 01,166,211,0,0,3,Ground + First,Yes,No,Yes,Available,"17,966,000",4 Years
+13,10,JF11-VAV-010,JF11-VAV-010-02,VAV,The Duo Villa,Twin House,Twin House - Type 02,168,213,0,0,3,Ground + First,Yes,No,Yes,Available,"17,961,000",4 Years
+14,11,JF11-VAV-011,JF11-VAV-011-01,VAV,The Duo Villa,Twin House,Twin House - Type 01,166,211,0,0,3,Ground + First,Yes,No,Yes,Available,"17,966,000",4 Years
+15,11,JF11-VAV-011,JF11-VAV-011-02,VAV,The Duo Villa,Twin House,Twin House - Type 02,168,211,0,0,3,Ground + First,Yes,No,Yes,Available,"17,895,000",4 Years
+16,12,JF11-VAV-012,JF11-VAV-012-01,VAV,The Duo Villa,Twin House,Twin House - Type 01,166,211,0,0,3,Ground + First,Yes,No,Yes,Available,"17,814,000",4 Years
+17,15,JF11-VUV-015,JF11-VUV-015-06,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 04,149,213,0,0,3,Ground + First,Yes,No,Yes,Available,"16,515,000",4 Years
+18,17,JF11-VAV-017,JF11-VAV-017-02,VAV,The Duo Villa,Twin House,Twin House - Type 02,168,221,0,0,3,Ground + First,Yes,No,Yes,Available,"18,771,000",4 Years
+19,18,JF11-VUV-018,JF11-VUV-018-01,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 01,152,194,0,0,3,Ground + First,Yes,No,Yes,Available,"16,383,000",4 Years
+20,18,JF11-VUV-018,JF11-VUV-018-02,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,149,185,0,0,3,Ground + First,Yes,No,Yes,Available,"15,708,000",4 Years
+21,22,JF11-VAV-022,JF11-VAV-022-01,VAV,The Duo Villa,Twin House,Twin House - Type 01,166,211,0,0,3,Ground + First,Yes,No,Yes,Available,"18,318,000",4 Years
+22,22,JF11-VAV-022,JF11-VAV-022-02,VAV,The Duo Villa,Twin House,Twin House - Type 02,168,215,0,0,3,Ground + First,Yes,No,Yes,Available,"18,025,000",4 Years
+23,25,JF11-VL1-025,JF11-VL1-025-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"9,584,000",4 Years
+24,25,JF11-VL1-025,JF11-VL1-025-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,759,000",4 Years
+25,25,JF11-VL1-025,JF11-VL1-025-23,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"9,331,000",4 Years
+26,26,JF11-VL1-026,JF11-VL1-026-13,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"9,003,000",4 Years
+27,26,JF11-VL1-026,JF11-VL1-026-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,759,000",4 Years
+28,26,JF11-VL1-026,JF11-VL1-026-22,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"9,167,000",4 Years
+29,27,JF11-VL2-027,JF11-VL2-027-11,VL2,The Ripa Residences 02,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,90,0,0,0,2,First,No,No,Yes,Available,"9,484,000",4 Years
+30,27,JF11-VL2-027,JF11-VL2-027-12,VL2,The Ripa Residences 02,Chalets - 3 Beds - Upper,Chalets - 3 Beds - Upper,112,0,0,45,3,First + Penthouse,No,No,Yes,Available,"11,696,000",4 Years
+31,27,JF11-VL2-027,JF11-VL2-027-13,VL2,The Ripa Residences 02,Chalets - 3 Beds - Upper,Chalets - 3 Beds - Upper,112,0,0,45,3,First + Penthouse,No,No,Yes,Available,"11,696,000",4 Years
+32,28,JF11-VL1-028,JF11-VL1-028-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"9,410,000",4 Years
+33,28,JF11-VL1-028,JF11-VL1-028-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,584,000",4 Years
+34,35,JF11-VL1-035,JF11-VL1-035-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"9,584,000",4 Years
+35,35,JF11-VL1-035,JF11-VL1-035-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,584,000",4 Years
+36,35,JF11-VL1-035,JF11-VL1-035-23,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"9,167,000",4 Years
+37,36,JF11-VL1-036,JF11-VL1-036-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"9,584,000",4 Years
+38,36,JF11-VL1-036,JF11-VL1-036-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,759,000",4 Years
+39,36,JF11-VL1-036,JF11-VL1-036-22,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"9,167,000",4 Years
+40,36,JF11-VL1-036,JF11-VL1-036-23,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"9,167,000",4 Years
+41,37,JF11-VL1-037,JF11-VL1-037-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"9,584,000",4 Years
+42,37,JF11-VL1-037,JF11-VL1-037-12,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"9,003,000",4 Years
+43,37,JF11-VL1-037,JF11-VL1-037-13,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"9,003,000",4 Years
+44,37,JF11-VL1-037,JF11-VL1-037-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,759,000",4 Years
+45,37,JF11-VL1-037,JF11-VL1-037-22,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"9,167,000",4 Years
+46,37,JF11-VL1-037,JF11-VL1-037-23,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"9,167,000",4 Years
+47,38,JF11-VL2-038,JF11-VL2-038-14,VL2,The Ripa Residences 02,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,91,0,0,0,2,First,No,No,Yes,Available,"9,412,000",4 Years
+48,39,JF11-VUV-039,JF11-VUV-039-01,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 01,152,186,0,0,3,Ground + First,Yes,No,Yes,Available,"15,979,000",4 Years
+49,39,JF11-VUV-039,JF11-VUV-039-02,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,149,169,0,0,3,Ground + First,Yes,No,Yes,Available,"15,626,000",4 Years
+50,39,JF11-VUV-039,JF11-VUV-039-04,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,150,169,0,0,3,Ground + First,Yes,No,Yes,Available,"16,570,000",4 Years
+51,39,JF11-VUV-039,JF11-VUV-039-06,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 04,149,213,0,0,3,Ground + First,Yes,No,Yes,Available,"17,785,000",4 Years
+52,40,JF11-VSC-040,JF11-VSC-040-11,VSC,The Solus Chalet,Standalone Chalet - 3 Beds - Upper,Standalone Chalet - 3 Beds - Upper,123,0,0,0,3,First,Yes,No,Yes,Available,"12,264,000",4 Years
+53,41,JF11-VAV-041,JF11-VAV-041-01,VAV,The Duo Villa,Twin House,Twin House - Type 01,166,212,0,0,3,Ground + First,Yes,No,Yes,Available,"17,998,000",4 Years
+54,41,JF11-VAV-041,JF11-VAV-041-02,VAV,The Duo Villa,Twin House,Twin House - Type 02,168,213,0,0,3,Ground + First,Yes,No,Yes,Available,"18,112,000",4 Years
+55,44,JF11-VL1-044,JF11-VL1-044-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"10,107,000",4 Years
+56,44,JF11-VL1-044,JF11-VL1-044-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"10,107,000",4 Years
+57,44,JF11-VL1-044,JF11-VL1-044-22,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"9,045,000",4 Years
+58,44,JF11-VL1-044,JF11-VL1-044-23,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"9,045,000",4 Years
+59,143,JF11-VL1-143,JF11-VL1-143-01,VL1,The Ripa Residences 01,Chalets - 2 Beds - Ground,Chalets - 2 Beds - Ground - Corner,94,0,104,0,2,Ground,No,No,Yes,Available,"10,118,000",4 Years
+60,143,JF11-VL1-143,JF11-VL1-143-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"8,974,000",4 Years
+61,143,JF11-VL1-143,JF11-VL1-143-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"8,974,000",4 Years
+62,144,JF11-VL1-144,JF11-VL1-144-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,105,000",4 Years
+63,145,JF11-VL1-145,JF11-VL1-145-01,VL1,The Ripa Residences 01,Chalets - 2 Beds - Ground,Chalets - 2 Beds - Ground - Corner,94,0,102,0,2,Ground,No,No,Yes,Available,"10,106,000",4 Years
+64,145,JF11-VL1-145,JF11-VL1-145-03,VL1,The Ripa Residences 01,Chalets - 2 Beds - Ground,Chalets - 2 Beds - Ground - Middle,85,0,39,0,2,Ground,No,No,Yes,Available,"9,098,000",4 Years
+65,145,JF11-VL1-145,JF11-VL1-145-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"8,974,000",4 Years
+66,145,JF11-VL1-145,JF11-VL1-145-12,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"8,431,000",4 Years
+67,145,JF11-VL1-145,JF11-VL1-145-13,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"8,431,000",4 Years
+68,145,JF11-VL1-145,JF11-VL1-145-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"8,974,000",4 Years
+69,145,JF11-VL1-145,JF11-VL1-145-23,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"8,431,000",4 Years
+70,146,JF11-VL1-146,JF11-VL1-146-23,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"8,840,000",4 Years
+71,148,JF11-VUV-148,JF11-VUV-148-01,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 01,152,201,0,0,3,Ground + First,Yes,No,Yes,Available,"15,824,000",4 Years
+72,148,JF11-VUV-148,JF11-VUV-148-02,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,149,172,0,0,3,Ground + First,Yes,No,Yes,Available,"15,545,000",4 Years
+73,148,JF11-VUV-148,JF11-VUV-148-03,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 03,149,171,0,0,3,Ground + First,Yes,No,Yes,Available,"15,512,000",4 Years
+74,148,JF11-VUV-148,JF11-VUV-148-05,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,150,171,0,0,3,Ground + First,Yes,No,Yes,Available,"15,545,000",4 Years
+75,148,JF11-VUV-148,JF11-VUV-148-06,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 04,149,245,0,0,3,Ground + First,Yes,No,Yes,Available,"17,004,000",4 Years
+76,149,JF11-VUV-149,JF11-VUV-149-01,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 01,152,182,0,0,3,Ground + First,Yes,No,Yes,Available,"15,478,000",4 Years
+77,149,JF11-VUV-149,JF11-VUV-149-02,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,149,169,0,0,3,Ground + First,Yes,No,Yes,Available,"14,992,000",4 Years
+78,149,JF11-VUV-149,JF11-VUV-149-03,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 03,149,169,0,0,3,Ground + First,Yes,No,Yes,Available,"14,992,000",4 Years
+79,149,JF11-VUV-149,JF11-VUV-149-04,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,150,169,0,0,3,Ground + First,Yes,No,Yes,Available,"15,024,000",4 Years
+80,149,JF11-VUV-149,JF11-VUV-149-05,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,150,169,0,0,3,Ground + First,Yes,No,Yes,Available,"15,024,000",4 Years
+81,149,JF11-VUV-149,JF11-VUV-149-06,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 04,149,226,0,0,3,Ground + First,Yes,No,Yes,Available,"16,294,000",4 Years
+82,155,JF11-VUV-155,JF11-VUV-155-05,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,150,177,0,0,3,Ground + First,Yes,No,Yes,Available,"15,928,000",4 Years
+83,155,JF11-VUV-155,JF11-VUV-155-06,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 04,149,233,0,0,3,Ground + First,Yes,No,Yes,Available,"16,963,000",4 Years
+84,160,JF11-VL1-160,JF11-VL1-160-01,VL1,The Ripa Residences 01,Chalets - 2 Beds - Ground,Chalets - 2 Beds - Ground - Corner,94,0,112,0,2,Ground,No,No,Yes,Available,"10,492,000",4 Years
+85,160,JF11-VL1-160,JF11-VL1-160-02,VL1,The Ripa Residences 01,Chalets - 2 Beds - Ground,Chalets - 2 Beds - Ground - Middle,85,0,39,0,2,Ground,No,No,Yes,Available,"9,397,000",4 Years
+86,160,JF11-VL1-160,JF11-VL1-160-03,VL1,The Ripa Residences 01,Chalets - 2 Beds - Ground,Chalets - 2 Beds - Ground - Middle,85,0,39,0,2,Ground,No,No,Yes,Available,"9,524,000",4 Years
+87,160,JF11-VL1-160,JF11-VL1-160-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"9,279,000",4 Years
+88,160,JF11-VL1-160,JF11-VL1-160-12,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"8,717,000",4 Years
+89,160,JF11-VL1-160,JF11-VL1-160-13,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"8,840,000",4 Years
+90,160,JF11-VL1-160,JF11-VL1-160-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,454,000",4 Years
+91,160,JF11-VL1-160,JF11-VL1-160-22,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"8,881,000",4 Years
+92,160,JF11-VL1-160,JF11-VL1-160-23,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"9,003,000",4 Years
+93,162,JF11-VL1-162,JF11-VL1-162-01,VL1,The Ripa Residences 01,Chalets - 2 Beds - Ground,Chalets - 2 Beds - Ground - Corner,94,0,102,0,2,Ground,No,No,Yes,Available,"10,472,000",4 Years
+94,162,JF11-VL1-162,JF11-VL1-162-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"9,322,000",4 Years
+95,162,JF11-VL1-162,JF11-VL1-162-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,322,000",4 Years
+96,163,JF11-VL1-163,JF11-VL1-163-01,VL1,The Ripa Residences 01,Chalets - 2 Beds - Ground,Chalets - 2 Beds - Ground - Corner,94,0,102,0,2,Ground,No,No,Yes,Available,"10,472,000",4 Years
+97,163,JF11-VL1-163,JF11-VL1-163-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"9,322,000",4 Years
+98,163,JF11-VL1-163,JF11-VL1-163-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,498,000",4 Years
+99,164,JF11-VL1-164,JF11-VL1-164-01,VL1,The Ripa Residences 01,Chalets - 2 Beds - Ground,Chalets - 2 Beds - Ground - Corner,94,0,102,0,2,Ground,No,No,Yes,Available,"10,472,000",4 Years
+100,164,JF11-VL1-164,JF11-VL1-164-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"9,322,000",4 Years
+101,164,JF11-VL1-164,JF11-VL1-164-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,498,000",4 Years
+102,165,JF11-VL1-165,JF11-VL1-165-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"9,322,000",4 Years
+103,165,JF11-VL1-165,JF11-VL1-165-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,498,000",4 Years
+104,166,JF11-VL1-166,JF11-VL1-166-01,VL1,The Ripa Residences 01,Chalets - 2 Beds - Ground,Chalets - 2 Beds - Ground - Corner,94,0,102,0,2,Ground,No,No,Yes,Available,"10,472,000",4 Years
+105,166,JF11-VL1-166,JF11-VL1-166-11,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,93,0,0,0,2,First,No,No,Yes,Available,"9,322,000",4 Years
+106,166,JF11-VL1-166,JF11-VL1-166-12,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"8,758,000",4 Years
+107,166,JF11-VL1-166,JF11-VL1-166-21,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,94,0,0,0,2,Second,No,No,Yes,Available,"9,498,000",4 Years
+108,166,JF11-VL1-166,JF11-VL1-166-23,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"8,921,000",4 Years
+109,26,JF11-VL1-026,JF11-VL1-026-01,VL1,The Ripa Residences 01,Chalets - 2 Beds - Ground,Chalets - 2 Beds - Ground - Corner,94,0,102,0,2,Ground,No,No,Yes,Available,"10,745,000",4 Years
+110,35,JF11-VL1-035,JF11-VL1-035-12,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"9,003,000",4 Years
+111,25,JF11-VL1-025,JF11-VL1-025-12,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"9,003,000",4 Years
+112,35,JF11-VL1-035,JF11-VL1-035-22,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"9,003,000",4 Years
+113,12,JF11-VAV-012,JF11-VAV-012-02,VAV,The Duo Villa,Twin House,Twin House - Type 02,168,211,0,0,3,Ground + First,Yes,No,Yes,Available,"17,595,000",4 Years
+114,38,JF11-VL2-038,JF11-VL2-038-11,VL2,The Ripa Residences 02,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Corner,90,0,0,0,2,First,No,No,Yes,Available,"9,484,000",4 Years
+115,9,JF11-VUV-009,JF11-VUV-009-03,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 03,149,169,0,0,3,Ground + First,Yes,No,Yes,Available,"15,672,000",4 Years
+116,155,JF11-VUV-155,JF11-VUV-155-01,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 01,152,199,0,0,3,Ground + First,Yes,No,Yes,Available,"17,008,000",4 Years
+117,19,JF11-VPC-019,JF11-VPC-019-12,VPC,The Prima Chalet,Premium Chalet - 3 Beds - Upper,Premium Chalet - 3 Beds - Upper,117,0,0,27,3,First + Penthouse,No,No,Yes,Available,"12,134,000",4 Years
+118,5,JF11-VUV-005,JF11-VUV-005-06,VUV,The Nexus Villa,Townhouse - Corner,Townhouse - Type 04,149,223,0,0,3,Ground + First,Yes,No,Yes,Available,"16,837,000",4 Years
+119,38,JF11-VL2-038,JF11-VL2-038-12,VL2,The Ripa Residences 02,Chalets - 3 Beds - Upper,Chalets - 3 Beds - Upper,112,0,0,45,3,First + Penthouse,No,No,Yes,Available,"11,696,000",4 Years
+120,8,JF11-VSV-M-008,JF11-VSV-M-008,VSV-M,The Una Villa,One-Sided Villa,One-Sided Villa,191,228,0,46,4,Ground + First + Penthouse,Yes,No,Yes,Available,"21,608,000",4 Years
+121,3,JF11-VUV-003,JF11-VUV-003-03,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 03,149,177,0,0,3,Ground + First,Yes,No,Yes,Available,"15,894,000",4 Years
+122,146,JF11-VL1-146,JF11-VL1-146-13,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"8,840,000",4 Years
+123,166,JF11-VL1-166,JF11-VL1-166-22,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"8,921,000",4 Years
+124,44,JF11-VL1-044,JF11-VL1-044-13,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"9,045,000",4 Years
+125,9,JF11-VUV-009,JF11-VUV-009-04,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,150,169,0,0,3,Ground + First,Yes,No,Yes,Available,"15,434,000",4 Years
+126,155,JF11-VUV-155,JF11-VUV-155-04,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,150,171,0,0,3,Ground + First,Yes,No,Yes,Available,"16,000,000",4 Years
+127,26,JF11-VL1-026,JF11-VL1-026-12,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"9,003,000",4 Years
+128,19,JF11-VPC-019,JF11-VPC-019-02,VPC,The Prima Chalet,Premium Chalet - 2 Beds - Ground,Premium Chalet - 2 Beds - Ground,86,0,76,0,2,Ground,No,No,Yes,Available,"10,954,000",4 Years
+129,164,JF11-VL1-164,JF11-VL1-164-22,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"8,921,000",4 Years
+130,143,JF11-VL1-143,JF11-VL1-143-23,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"8,431,000",4 Years
+131,141,JF11-VL1-141,JF11-VL1-141-22,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"8,921,000",4 Years
+132,5,JF11-VUV-005,JF11-VUV-005-02,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,149,169,0,0,3,Ground + First,Yes,No,Yes,Available,"15,355,000",4 Years
+133,43,JF11-VSC-043,JF11-VSC-043-11,VSC,The Solus Chalet,Standalone Chalet - 3 Beds - Upper,Standalone Chalet - 3 Beds - Upper,123,0,0,0,3,First,Yes,No,Yes,Available,"12,719,000",4 Years
+134,57,JF11-VSC-057,JF11-VSC-057-01,VSC,The Solus Chalet,Standalone Chalet - 3 Beds - Ground,Standalone Chalet - 3 Beds - Ground,117,0,122,0,3,Ground,Yes,No,Yes,Available,"13,233,000",4 Years
+135,57,JF11-VSC-057,JF11-VSC-057-11,VSC,The Solus Chalet,Standalone Chalet - 3 Beds - Upper,Standalone Chalet - 3 Beds - Upper,123,0,0,0,3,First,Yes,No,Yes,Available,"12,264,000",4 Years
+136,141,JF11-VL1-141,JF11-VL1-141-12,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"8,921,000",4 Years
+137,60,JF11-VSV-060,JF11-VSV-060,VSV,The Una Villa,One-Sided Villa,One-Sided Villa,191,225,0,46,4,Ground + First + Penthouse,Yes,No,Yes,Available,"20,936,000",4 Years
+138,146,JF11-VL1-146,JF11-VL1-146-22,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"8,840,000",4 Years
+139,3,JF11-VUV-003,JF11-VUV-003-02,VUV,The Nexus Villa,Townhouse - Middle,Townhouse - Type 02,149,175,0,0,3,Ground + First,Yes,No,Yes,Available,"15,827,000",4 Years
+140,7,JF11-VAV-007,JF11-VAV-007-02,VAV,The Duo Villa,Twin House,Twin House - Type 02,168,212,0,0,3,Ground + First,Yes,No,Yes,Available,"18,879,000",4 Years
+141,166,JF11-VL1-166,JF11-VL1-166-13,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,First,No,No,Yes,Available,"8,758,000",4 Years
+142,163,JF11-VL1-163,JF11-VL1-163-23,VL1,The Ripa Residences 01,Chalets - 2 Beds - Upper,Chalets - 2 Beds - Upper - Middle,84,0,0,0,2,Second,No,No,Yes,Available,"8,921,000",4 Years
